@@ -8,6 +8,11 @@ title: "1.1 Course Overview"
 
 -   Structure of the Theory of Computation:
 
+```{figure} ../figures/ch1-structure.svg
+:width: 80%
+:alt: Theory of Computation divided into Automata, Languages and Grammars; Computability; and Complexity.
+```
+
 ##  Automata, Languages and Grammars
 
 -   Definitions and properties of formal (mathematical) computer models.

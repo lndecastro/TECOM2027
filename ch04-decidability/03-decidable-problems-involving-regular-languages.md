@@ -156,7 +156,12 @@ The *C* language is:
 
 This expression is known as *the symmetric difference* of *L*(*A*) and *L*(*B*).
 
-Figure 8: Symmetrical difference between *L* (*A*) and *L* (*B*).
+```{figure} ../figures/ch4-symmetric-difference.svg
+:width: 60%
+:alt: Two overlapping circles L(A) and L(B); only the non-overlapping parts are shaded.
+
+Figure 8: Symmetrical difference between *L*(*A*) and *L*(*B*).
+```
 :::
 
 -   The symmetric difference is useful here, since *L* (*C*) = ∅ if and only if *L*(*A*) = *L*(*B*).

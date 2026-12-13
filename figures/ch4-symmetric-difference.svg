@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" font-family="Georgia, serif" font-size="18">
+  <path fill="#9fd3d8" fill-rule="evenodd" d="M65 120a95 95 0 1 0 190 0a95 95 0 1 0 -190 0Z M165 120a95 95 0 1 0 190 0a95 95 0 1 0 -190 0Z"/>
+  <circle cx="160" cy="120" r="95" fill="none" stroke="#333" stroke-width="2"/>
+  <circle cx="260" cy="120" r="95" fill="none" stroke="#333" stroke-width="2"/>
+  <text x="105" y="126" text-anchor="middle" font-style="italic">L(A)</text>
+  <text x="315" y="126" text-anchor="middle" font-style="italic">L(B)</text>
+</svg>
