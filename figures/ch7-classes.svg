@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="300" fill="white"/>
+<ellipse cx="280" cy="150" rx="270" ry="138" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
+<ellipse cx="280" cy="150" rx="198" ry="101" fill="#dde8f7" stroke="#2b4c7e" stroke-width="1.5"/>
+<ellipse cx="280" cy="150" rx="127" ry="63" fill="#cbdcf2" stroke="#2b4c7e" stroke-width="1.5"/>
+<ellipse cx="280" cy="150" rx="55" ry="26" fill="#b9d0ee" stroke="#2b4c7e" stroke-width="1.5"/>
+<text x="280" y="33" text-anchor="middle" font-size="16" fill="#1a2b45">EXPTIME</text>
+<text x="280" y="70" text-anchor="middle" font-size="16" fill="#1a2b45">PSPACE = NPSPACE</text>
+<text x="280" y="108" text-anchor="middle" font-size="16" fill="#1a2b45">NP</text>
+<text x="280" y="156" text-anchor="middle" font-size="16" fill="#1a2b45">P</text>
+</svg>

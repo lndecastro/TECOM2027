@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="400" fill="white"/>
+<ellipse cx="320" cy="200" rx="310" ry="188" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
+<ellipse cx="320" cy="200" rx="259" ry="156" fill="#dde8f7" stroke="#2b4c7e" stroke-width="1.5"/>
+<ellipse cx="320" cy="200" rx="208" ry="123" fill="#cbdcf2" stroke="#2b4c7e" stroke-width="1.5"/>
+<ellipse cx="320" cy="200" rx="157" ry="91" fill="#b9d0ee" stroke="#2b4c7e" stroke-width="1.5"/>
+<ellipse cx="320" cy="200" rx="106" ry="58" fill="#a7c4e9" stroke="#2b4c7e" stroke-width="1.5"/>
+<ellipse cx="320" cy="200" rx="55" ry="26" fill="#95b8e4" stroke="#2b4c7e" stroke-width="1.5"/>
+<text x="320" y="33" text-anchor="middle" font-size="16" fill="#1a2b45">EXPTIME</text>
+<text x="320" y="65" text-anchor="middle" font-size="16" fill="#1a2b45">PSPACE = NPSPACE</text>
+<text x="320" y="98" text-anchor="middle" font-size="16" fill="#1a2b45">NP</text>
+<text x="320" y="130" text-anchor="middle" font-size="16" fill="#1a2b45">P</text>
+<text x="320" y="163" text-anchor="middle" font-size="16" fill="#1a2b45">NL</text>
+<text x="320" y="206" text-anchor="middle" font-size="16" fill="#1a2b45">L</text>
+</svg>
