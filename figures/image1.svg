@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="102.25699" height="31.765046" viewBox="0 0 102.25699 31.765046">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,-246.781,437.133)" d="M246.781 405.36796H349.038V437.133H246.781Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,-246.781,437.133)" d="M0 .028H595.247V841.88906H0Z" clip-rule="evenodd"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<path transform="matrix(1,0,0,-1,-246.781,437.133)" d="M0 841.889H595.247V.028H0V841.889Z" fill="#ffffff" fill-rule="evenodd"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -246.781 437.133)" font-size="18" font-family="OpenSymbol"><tspan y="-416.465" x="330.746">&#xf0c6;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -246.781 437.133)" font-size="18" font-family="OpenSymbol"><tspan y="-416.465" x="317.197">&#xf03d;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -246.781 437.133)" font-size="18" font-family="OpenSymbol"><tspan y="-416.465" x="273.203">&#xf0c7;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -246.781 437.133)" font-size="11.991" font-family="Liberation Serif"><tspan y="-411.958" x="304.894">2</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -246.781 437.133)" font-size="11.991" font-family="Liberation Serif"><tspan y="-411.958" x="263.254">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -246.781 437.133)" font-size="18" font-family="Liberation Serif" font-style="italic"><tspan y="-416.465" x="291.373">X</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -246.781 437.133)" font-size="18" font-family="Liberation Serif" font-style="italic"><tspan y="-416.465" x="250.781">X</tspan></text>
+</g>
+</g>
+</svg>

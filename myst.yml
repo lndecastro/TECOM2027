@@ -1,0 +1,61 @@
+# Jupyter Book 2 (MyST) configuration
+version: 1
+project:
+  id: cot4420-theory-of-computation
+  title: Theory of Computation
+  subtitle: COT 4420, Florida Gulf Coast University
+  authors:
+    - name: Leandro Nunes de Castro
+  copyright: "© Prof. Leandro Nunes de Castro"
+  github: https://github.com/lndecastro/TECOM2027
+  numbering:
+    headings: false
+    figure: false
+    title: false
+  toc:
+    - file: index.md
+    - file: notation.md
+    - file: course-map.md
+    - title: "Part I: Foundations"
+      children:
+        - file: ch01-fundamentals/index.md
+          children:
+            - pattern: "ch01-fundamentals/[0-9]*"
+    - title: "Part II: Automata and Languages"
+      children:
+        - file: ch02-finite-automata/index.md
+          children:
+            - pattern: "ch02-finite-automata/[0-9]*"
+    - title: "Part III: Computability"
+      children:
+        - file: ch03-turing-machines/index.md
+          children:
+            - pattern: "ch03-turing-machines/[0-9]*"
+        - file: ch04-decidability/index.md
+          children:
+            - pattern: "ch04-decidability/[0-9]*"
+    - title: "Part IV: Complexity"
+      children:
+        - file: ch05-complexity/index.md
+          children:
+            - pattern: "ch05-complexity/[0-9]*"
+        - file: ch06-np-complete/index.md
+          children:
+            - pattern: "ch06-np-complete/[0-9]*"
+        - file: ch07-space-complexity/index.md
+          children:
+            - pattern: "ch07-space-complexity/[0-9]*"
+    - title: "Part V: Natural Computing"
+      children:
+        - file: ch08-evolutionary-computation/index.md
+          children:
+            - pattern: "ch08-evolutionary-computation/[0-9]*"
+    - file: projects/index.md
+      children:
+        - pattern: "projects/[0-9]*"
+    - file: references.md
+site:
+  template: book-theme
+  options:
+    logo_text: Theory of Computation
+    folders: true

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="346.90003" height="307.90003" viewBox="0 0 346.90003 307.90003">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" d="M237.05 151.50299H583.95V459.403H237.05Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" d="M0 .028H841.861V595.30307H0Z" clip-rule="evenodd"/>
+</clipPath>
+</defs>
+<g>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="12" font-family="Liberation Sans" font-weight="bold"><tspan y="-358.753" x="244.25 254.246 260.894 271.586 278.88203 283.574">Memory</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="12" font-family="Liberation Sans" font-weight="bold"><tspan y="-344.953" x="244.25 250.898 258.24198 265.58598 270.22999 276.91398 283.56199 290.24598 296.89399 303.542 310.22599 316.874 323.55799 330.206">address1000110</tspan></text>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" d="M406.4 157.503H373.15V217.703H439.65V157.503H406.4Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M406.4 157.503H373.15V217.703H439.65V157.503H406.4Z"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-width=".5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M413.75 217.703C401.1 244.603 388.55 271.403 384 292.403 379.5 313.453 382.3 325.053 385.3 338.553"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" d="M386.55 343.953 388.15 337.453 382.35 338.803 386.55 343.953Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-width=".5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M421.1 217.703C421.1 217.703 416.05 248.953 410.75 281.903"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" d="M409.85 287.353 413.75 282.003 407.85 281.053 409.85 287.353Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-width=".5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M425.2 217.703C433.05 220.853 440.95 224.003 445.85 227.403 450.7 230.753 450.3 231.153 451.65 233.103"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" d="M454.5 237.853 454 231.203 448.9 234.303 454.5 237.853Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.85 343.703H577.95"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.85 371.703H577.95"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="12" font-family="Liberation Sans" font-weight="bold"><tspan y="-397.553" x="243.05 246.386 253.682 260.366 264.362 269.006 276.35 282.99803 286.99403 290.33003 297.62605 304.97004 311.61805">Instructions </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="12" font-family="Liberation Sans" font-weight="bold"><tspan y="-383.753" x="243.05 249.698 257.042 264.386 271.682 275.678 282.362 287.006 290.342 293.64204 296.97804 300.31404 306.96205 313.64604 320.29405 326.97804 333.62605">counter    001110</tspan></text>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.75 382.503 577.9 382.403"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.9 410.503 577.8 410.403"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="12" font-family="Liberation Sans" font-weight="bold"><tspan y="-440.503" x="245.05 255.046 261.69404 272.38603 279.68205 284.37403 291.02204">Memory </tspan></text>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.75 425.403 577.9 425.303"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.9 453.403 577.8 453.303"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="12" font-family="Liberation Sans" font-weight="bold"><tspan y="-302.053" x="244.25 247.586 254.882 262.22599 269.522 273.518 276.854 280.85 284.186 287.48603 294.17 297.506 300.80604">Input file...</tspan></text>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.75 287.253 577.9 287.153"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.85 315.253 577.85 315.153"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="12" font-family="Liberation Sans" font-weight="bold"><tspan y="-254.403" x="245.05 254.386 261.03404 265.726 273.02204 279.70603 287.00205 293.68605 296.98606 300.32206">Garbage...</tspan></text>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.85 239.553 577.95 239.453"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M318.9 267.553 577.9 267.503"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-width=".5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M399.35 218.353C393.05 229.203 369.05 261.653 361.5 283.353 353.95 305.053 353.6 331.953 353.95 348.353 354.25 364.753 358.55 370.003 361.45 376.603"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" d="M363.4 381.753 364.05 375.153 358.5 377.303 363.4 381.753Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-width=".5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M386 218.403C359.75 257.353 333.55 296.253 327.25 330.653 321 365.003 333.1 391.353 345.95 419.453"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" d="M348.3 424.503 348.5 417.853 343.1 420.303 348.3 424.503Z" fill-rule="evenodd"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="12" font-family="Liberation Serif" font-style="italic"><tspan y="-548.103" x="616.65 623.322 629.322 634.638 640.638 645.306 650.622 653.622 659.622 662.946 665.946 673.938 679.938 688.602 694.602 700.602 703.92599 709.92599 713.24996 716.5739 722.5739">Theory of Computation</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="18" font-family="OpenSymbol"><tspan y="-507.603" x="113.5">&#xf0b7;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="18" font-family="Liberation Serif"><tspan y="-507.603" x="131.5 142.48 151.48 160.04799 165.178 176.15799 185.15799 191.152 196.138 205.138 214.714 219.84401 233.83002 241.80402 249.77802 258.778 263.764 272.764 281.332 286.462 291.448 301.024 306.154 315.154 323.722 328.852 337.852 344.854 352.828 362.404 367.534 372.52 382.09599 387.22599 394.228 399.214 413.19999 422.19999 427.18598 435.15998 440.14598 448.71397 453.84397 462.41197 467.54197 475.51597 484.51597 498.50196 507.50196 516.50198 521.488 529.462 536.05 541.18 550.18 558.154 565.75 570.88 584.866 593.866 598.85208 603.8381 608.8241 617.8241 622.8101 631.3781 636.5081 641.49417 649.46817 658.46817 666.44216 673.44418 678.52017 683.65017 692.65017 701.65017 707.24819 712.3782 720.3522">The Turing machine to be used to simulate a computer has multiple tapes, but as</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="18" font-family="Liberation Serif"><tspan y="-507.603" x="728.6"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="18" font-family="Liberation Serif"><tspan y="-476.553" x="131.5 140.5 145.486 152.48799 160.46199 169.46199 176.46399 183.46599 191.43999 200.43999 204.93999 209.43999 214.426 219.41199 223.91199 228.89798 235.89998 240.39998 248.37398 257.37397 266.37397 271.35997 280.35997 288.33396 293.31996 301.29396 310.29396 315.27995 319.77995 324.76594 333.76594 338.26594 346.23994 350.73994 357.74195 362.72795 371.72795 380.72795 385.71394 393.68794 399.68193 404.6679 412.6419 421.6419 429.6159 434.1159 448.1019 456.0759 464.0499 473.0499 478.0359 487.0359 495.0099">discussed, it is equivalent to a single-tape machine.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="18" font-family="OpenSymbol"><tspan y="-122.803" x="113.5">&#xf0b7;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="18" font-family="Liberation Serif"><tspan y="-122.803" x="131.5 142.48 151.48 159.454 163.954 174.93399 190.93599 195.43599 208.43199 213.418 218.40399 223.38999 227.88999 234.89199 239.87799 253.86399 262.86399 267.84999 275.82398 280.80998 288.78398 293.28398 301.25798 310.25798 314.75798 319.74397 328.74397 335.74598 340.73197 346.72596 355.72596 363.69996 368.68595 373.67195 382.67195 391.67195 396.17195 404.14595 413.14595 421.11994 426.10594 434.07994 438.57994 446.55393 453.55595 458.05595 464.04994 473.04994 478.03593 483.0219 492.0219 505.0179 512.0199">The TM will simulate an instruction cycle as follows:</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="14" font-family="Liberation Serif" font-style="italic"><tspan y="-49.353" x="113.5 122.824 129.824 136.824 143.026 148.472 152.35 159.35 166.35 170.22801 173.72801 184.35402 187.85402 195.63802 201.84001 208.84001 215.84001 222.84001 228.28601 235.28601 238.78601 248.11002 255.11002 262.11003 268.312 273.75804 277.25804 284.25804 290.46003 293.96003 303.28404 310.28404 315.73005 319.60804 325.05406">Copyright &#x00a9; Leandro Nunes de Castro</tspan></text>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-width=".5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M728.45 544.303H113.4"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-width=".5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M113.4 63.653H728.45"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-width=".5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M728.45 544.303H113.4"/>
+<path transform="matrix(1,0,0,-1,-237.05,459.403)" stroke-width=".5" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M113.4 63.653H728.45"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -237.05 459.403)" font-size="18" font-family="Liberation Serif"><tspan y="-47.103" x="701.55 710.55 719.55">143</tspan></text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="74.63428" height="31.750733" viewBox="0 0 74.63428 31.750733">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,-260.472,434.242)" d="M260.472 402.49128H335.10627V434.242H260.472Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,-260.472,434.242)" d="M0 .028H595.247V841.88906H0Z" clip-rule="evenodd"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<path transform="matrix(1,0,0,-1,-260.472,434.242)" d="M0 841.889H595.247V.028H0V841.889Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,-260.472,434.242)" stroke-width=".79368" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M275.102 416.862 277.483 418.223"/>
+<path transform="matrix(1,0,0,-1,-260.472,434.242)" stroke-width="1.55902" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M277.483 417.826 280.97 411.561"/>
+<path transform="matrix(1,0,0,-1,-260.472,434.242)" stroke-width=".79368" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M281.339 411.561 285.959 430.242H297.184"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -260.472 434.242)" font-size="18.794" font-family="Liberation Serif" font-style="italic"><tspan y="-412.355" x="317.537">m</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -260.472 434.242)" font-size="18.794" font-family="Liberation Serif" font-style="italic"><tspan y="-412.355" x="264.472">n</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -260.472 434.242)" font-size="18.794" font-family="OpenSymbol"><tspan y="-412.355" x="302.542">&#xf03d;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -260.472 434.242)" font-size="18.794" font-family="Liberation Serif"><tspan y="-412.355" x="287.121">2</tspan></text>
+</g>
+</g>
+</svg>

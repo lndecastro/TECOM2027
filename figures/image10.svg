@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="71.09595" height="59.78305" viewBox="0 0 71.09595 59.78305">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,-261.493,450.22273)" d="M261.493 390.43968H332.58897V450.22273H261.493Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,-261.493,450.22273)" d="M0 .028H595.247V841.88906H0Z" clip-rule="evenodd"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<path transform="matrix(1,0,0,-1,-261.493,450.22273)" d="M0 841.889H595.247V.028H0V841.889Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,-261.493,450.22273)" stroke-width=".85037" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M265.493 419.895 268.129 421.398"/>
+<path transform="matrix(1,0,0,-1,-261.493,450.22273)" stroke-width="1.70075" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M268.129 420.944 271.928 414.113"/>
+<path transform="matrix(1,0,0,-1,-261.493,450.22273)" stroke-width=".85037" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M272.353 414.113 277.398 434.579H289.701"/>
+<path transform="matrix(1,0,0,-1,-261.493,450.22273)" stroke-width=".85037" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M312.321 420.094H329.499"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -261.493 450.22273)" font-size="20.608" font-family="Liberation Serif" font-style="italic"><tspan y="-398.891" x="315.95">n</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -261.493 450.22273)" font-size="20.608" font-family="Liberation Serif" font-style="italic"><tspan y="-427.861" x="313.71">m</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -261.493 450.22273)" font-size="20.608" font-family="OpenSymbol"><tspan y="-414.963" x="295.54">&#xf03d;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -261.493 450.22273)" font-size="20.608" font-family="Liberation Serif"><tspan y="-414.963" x="278.674">2</tspan></text>
+</g>
+</g>
+</svg>

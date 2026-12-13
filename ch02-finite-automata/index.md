@@ -1,0 +1,7 @@
+---
+title: "Chapter 2: Finite Automata and Formal Languages"
+---
+
+Chapter 2 introduces the concept of **automata**, a special component of theoretical computer science that models how machines process information. Automata are abstract representations of computational systems, enabling us to analyze how tasks are executed, decisions are made, and patterns are recognized. The chapter begins with an overview of **finite automata**, the simplest type of automaton, emphasizing their importance in understanding computation\'s fundamental nature. You will explore their **key components** and learn how they are used in practical applications, such as controlling mechanical systems or validating inputs. A formal foundation is built through the study of **basic concepts** and a **formal definition**, ensuring clarity and precision.
+
+The chapter then transitions to **regular expressions**, a powerful tool used to describe patterns and define regular languages. Through examples and operations, you will gain practical skills in manipulating regular expressions to solve real-world problems, such as text processing and pattern matching. Finally, the chapter introduces **grammars**, which formalize the structure of languages, enabling us to parse and understand the rules governing computational systems and natural languages alike. By the end of this chapter, you will have a comprehensive understanding of automata, their applications, and their connection to formal languages, laying the foundation for further exploration of computation theory.

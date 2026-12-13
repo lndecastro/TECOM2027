@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="61.517976" height="61.16913" viewBox="0 0 61.517976 61.16913">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,-266.17,447.451)" d="M266.17 386.28187H327.688V447.451H266.17Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,-266.17,447.451)" d="M0 .028H595.247V841.88906H0Z" clip-rule="evenodd"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<path transform="matrix(1,0,0,-1,-266.17,447.451)" d="M0 841.889H595.247V.028H0V841.889Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,-266.17,447.451)" stroke-width="1.89918" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M270.17 411.023 275.953 414.339"/>
+<path transform="matrix(1,0,0,-1,-266.17,447.451)" stroke-width="3.79836" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M275.953 413.376 284.372 398.21"/>
+<path transform="matrix(1,0,0,-1,-266.17,447.451)" stroke-width="1.89918" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M285.335 398.21 296.447 443.451H323.688"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -266.17 447.451)" font-size="45.496" font-family="Liberation Serif"><tspan y="-400.109" x="299.282">2</tspan></text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="403.291" height="157.01499" viewBox="0 0 403.291 157.01499">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M85.178 349.961H488.469V506.97599H85.178Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M0 .028H595.247V841.88906H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M89.177 338.428H506.068V503.489H89.177Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M150.462 408.812H192.30101V428.286H150.462Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_5">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M202.648 403.228H254.607V435.968H202.648Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_6">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M280.289 405.921H333.495V425.593H280.289Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_7">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M375.533 393.902H447.986V427.265H375.533Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_8">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M89.177 338.428H506.068V503.489H89.177Z" clip-rule="evenodd"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M0 841.889H595.247V.028H0V841.889Z" fill="#ffffff" fill-rule="evenodd"/>
+</g>
+<g clip-path="url(#clip_3)">
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Serif"><tspan y="-492.292" x="89.178"> </tspan></text>
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" d="M171.014 447.561C155.65 447.561 143.206 435.117 143.206 419.754 143.206 404.39 155.65 391.946 171.014 391.946 186.378 391.946 198.822 404.39 198.822 419.754 198.822 435.117 186.378 447.561 171.014 447.561Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" stroke-width=".75091" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M171.014 447.561C155.65 447.561 143.206 435.117 143.206 419.754 143.206 404.39 155.65 391.946 171.014 391.946 186.378 391.946 198.822 404.39 198.822 419.754 198.822 435.117 186.378 447.561 171.014 447.561Z"/>
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" stroke-width=".75091" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M202.394 464.087C163.02 464.087 131.102 444.245 131.102 419.754 131.102 395.291 163.02 375.42 202.394 375.42 241.767 375.42 273.657 395.291 273.657 419.754 273.657 444.245 241.767 464.087 202.394 464.087Z"/>
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" stroke-width=".75091" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M298.431 478.969C195.676 478.969 112.394 450.991 112.394 416.465 112.394 381.939 195.676 353.961 298.431 353.961 401.187 353.961 484.469 381.939 484.469 416.465 484.469 450.991 401.187 478.969 298.431 478.969Z"/>
+</g>
+<g clip-path="url(#clip_4)">
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Sans"><tspan y="-417.117" x="150.463 159.14449 165.7755 172.37055 179.00156 181.67555 188.30657">Regular</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Serif"><tspan y="-417.117" x="192.501"> </tspan></text>
+</g>
+<g clip-path="url(#clip_5)">
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Sans"><tspan y="-424.771" x="208.233 216.91449 223.5455 230.14055 233.45006 240.08107 246.07657 249.38608">Context </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Sans"><tspan y="-410.881" x="218.381 221.6905 225.62355 232.2186">free</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Serif"><tspan y="-410.881" x="239.074"> </tspan></text>
+</g>
+<g clip-path="url(#clip_6)">
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Sans"><tspan y="-414.424" x="280.29 288.9715 295.6025 301.57405 304.24803 310.87904 317.51005 324.14106 326.80305">Decidable</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Serif"><tspan y="-414.424" x="333.694"> </tspan></text>
+</g>
+<g clip-path="url(#clip_7)">
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Sans"><tspan y="-415.87" x="394.98 402.41444 409.04545 412.95454 415.6285 422.25953">Turing</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Sans"><tspan y="-415.87" x="428.939"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Sans"><tspan y="-402.179" x="375.534 384.21549 390.8465 396.81803 403.44905 410.08006 416.71107 419.38505 425.35658 431.98759 438.6186 441.49644">Recognizable</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -85.178 506.97599)" font-size="11.991" font-family="Liberation Serif"><tspan y="-402.179" x="448.413"> </tspan></text>
+</g>
+<g clip-path="url(#clip_8)">
+<path transform="matrix(1,0,0,-1,-85.178,506.97599)" stroke-width=".75091" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M244.205 469.048C178.413 469.048 125.065 445.265 125.065 415.898 125.065 386.56 178.413 362.777 244.205 362.777 310.025 362.777 363.373 386.56 363.373 415.898 363.373 445.265 310.025 469.048 244.205 469.048Z"/>
+</g>
+</g>
+</svg>
